@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "149000651871",
+    "project_id": "jobthree-munia",
+    "storage_bucket": "jobthree-munia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149000651871:android:a9f703816b32f45eaa47ea",
+        "android_client_info": {
+          "package_name": "com.example.a10_jobthree_munia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-Z9Y0V5fenGMLil744qs-CpxggPsz3-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
